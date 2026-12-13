@@ -29,7 +29,7 @@
 </p>
 
 #### 2. Multi-Mode Buckling & Safe Surrogate Modelling of Cold-Formed Steel Columns *(Ongoing)*
-- Built a unified open-source `Gmsh` + `CalculiX` multi-mode GMNIA pipeline validated 1:1 against 24 physical column tests (408/408 converged runs; mean $P_{\text{num}}/P_{\text{exp}} = 0.969$, CoV $5.37\%$).
+- Built a unified open-source `Gmsh` + `CalculiX` multi-mode GMNIA pipeline validated 1:1 against 24 physical column tests (408/408 converged runs; mean $P_{\text{num}}/P_{\text{exp}} = 0.969$, CoV 5.37%).
 - Developing physics-informed active learning and stratified one-sided **Mondrian Conformalized Quantile Regression (CQR)** in `PyTorch` for conservative lower-bound structural design against EN 1993-1-14 and AS/NZS 4600 DSM. *(Code to be released upon manuscript submission.)*
 
 ---

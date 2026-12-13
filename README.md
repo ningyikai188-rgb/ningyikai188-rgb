@@ -3,8 +3,9 @@
 **Undergraduate Student, Department of Engineering, King's College London**  
 *General Engineering (3-Year Programme, Penultimate Year)*
 
-[![Email](https://img.shields.io/badge/Email-yikai.ning%40kcl.ac.uk-blue?style=flat-square&logo=maildotru)](mailto:yikai.ning@kcl.ac.uk)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--0209--9142-A6CE39?style=flat-square&logo=orcid)](https://orcid.org/0009-0001-0209-9142)
+[![Academic Email](https://img.shields.io/badge/KCL%20Email-yikai.ning%40kcl.ac.uk-blue?style=flat-square&logo=maildotru)](mailto:yikai.ning@kcl.ac.uk)
+[![Personal Email](https://img.shields.io/badge/Personal%20Email-ningyikai188%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ningyikai188@gmail.com)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--0209--9142-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-0209-9142)
 
 ---
 
